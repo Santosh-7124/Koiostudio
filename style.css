@@ -6926,7 +6926,10 @@ footer {
   max-height: 0;
   opacity: 0;
   overflow: hidden;
-  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease, visibility 0.4s ease;
+  transition:
+    max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.4s ease,
+    visibility 0.4s ease;
 }
 
 .portfolio-home-faq-set.open .portfolio-home-faq-set-ans {
@@ -9231,7 +9234,9 @@ footer {
   .portfolio-home-gallery-left {
     gap: 40px;
   }
-
+  .portfolio-testimony-container {
+    display: none;
+  }
   .portfolio-home-gallery-imgs {
     width: 100%;
     height: 132px;
@@ -9252,7 +9257,6 @@ footer {
   .portfolio-sidebar.visible {
     display: none !important;
   }
-
 
   .portfolio-navbar {
     display: flex;
@@ -10450,7 +10454,6 @@ footer {
     align-items: flex-start;
     gap: 10px;
   }
-
 }
 
 @media screen and (max-width: 900px) {
@@ -10471,4 +10474,3 @@ footer {
     flex-direction: column;
   }
 }
-

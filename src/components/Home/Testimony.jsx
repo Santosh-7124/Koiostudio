@@ -4,33 +4,43 @@ import DesktopBackground from "../../assets/Home/Testimony/Desktop Background.we
 function Testimony() {
   const slides = [
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices. Lorem ipsum dolor sit placerat amet consectetur.",
-      personName: "Nishan Kumar",
+      desc: "Had an absolutely amazing experience working with them. The team is quite creative and talented. I got two websites made from them and I'll keep recommending them to people around me. Appreciate the team's experience and patience throughout the process.",
+      personName: "Bhrigav Dua",
       location: "India",
     },
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Lorem ipsum dolor sit amet consectetur. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices.",
-      personName: "Kishor Kumar",
+      desc: "I had a fantastic experience with Koios Studio when they redesigned our company website. Their team was not only professional but also incredibly creative and skilled.",
+      personName: "Raj Sakariya",
       location: "India",
     },
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis.",
-      personName: "Sunil Kumar",
+      desc: "An amazing experience! A company that would never let your expectations down, wonderful team and yes, if you have any design related work, Koios Studio is the right choice for you!",
+      personName: "Akshata Singh",
       location: "India",
     },
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices. Lorem ipsum dolor sit placerat amet consectetur.",
-      personName: "Nishan Kumar",
+      desc: "Your work and dedication deserves the 5 star rating. Keep it up. Recommended Koios Studio for people looking for digital solutions.",
+      personName: "Atul Lodha",
       location: "India",
     },
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Lorem ipsum dolor sit amet consectetur. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices.",
-      personName: "Kishor Kumar",
+      desc: "Excellent product and support. A good place to develop your ecommerce website and do digital marketing. Love it!",
+      personName: "Vijey Raghavan",
       location: "India",
     },
     {
-      desc: "Lorem ipsum dolor sit amet consectetur. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis. Vel mi ac est facilisi sem tortor massa maecenas. Dui accumsan nulla eu fames placerat id ultrices. Suspendisse convallis placerat id ultrices purus suspendisse dolor quis.",
-      personName: "Sunil Kumar",
+      desc: "Excellent service and smooth experience from concept to realisation. Highly professional team, very creative at work.",
+      personName: "Preethi",
+      location: "India",
+    },
+    {
+      desc: "Best service provided by the agency, also they give work on time. Beautiful and friendly nature.",
+      personName: "Rohit Rautela",
+      location: "India",
+    },
+    {
+      desc: "Young team with immense passion for their work.",
+      personName: "Shrinish Talanki",
       location: "India",
     },
   ];
@@ -48,7 +58,11 @@ function Testimony() {
   };
   return (
     <section className="template testimony">
-      <img src={DesktopBackground} alt="Testimonial background" className="template-background" />
+      <img
+        src={DesktopBackground}
+        alt="Testimonial background"
+        className="template-background"
+      />
       <div className="template-heading">
         <p>Our Pride</p>
         <h2>
