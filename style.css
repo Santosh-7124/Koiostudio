@@ -4837,7 +4837,8 @@ footer {
     display: flex;
   }
 
-  .desktop {
+  .desktop,
+  .notMobile {
     display: none;
   }
 
